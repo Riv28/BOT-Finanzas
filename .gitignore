@@ -1,0 +1,15 @@
+# Secretos: token del bot, llave del servidor, IP
+.env
+*.key
+*.pem
+servidor.txt
+
+# Datos financieros personales
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.pyc
